@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #f4f1ea;
+  --surface: #fffdf8;
+  --surface-alt: #efe9dd;
+  --text: #1c1917;
+  --dim: #78716c;
+  --border: #ddd5c5;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --accent-soft: #ccfbf1;
+  --band: #134e4a;
+  --band-text: #f0fdfa;
+  --band-dim: #99f6e4;
+  --warn: #d97706;
+  --warn-soft: #fef3c7;
+  --good: #15803d;
+  --good-soft: #dcfce7;
+  --bad: #b91c1c;
+  --bad-soft: #fee2e2;
+  --radius: 16px;
+  --shadow-card: 0 1px 3px rgba(28, 25, 23, 0.07), 0 16px 36px -14px rgba(28, 25, 23, 0.28);
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121210;
+    --surface: #1d1c19;
+    --surface-alt: #2a2823;
+    --text: #f0ede6;
+    --dim: #a8a29e;
+    --border: #3a372f;
+    --accent: #2dd4bf;
+    --accent-strong: #5eead4;
+    --accent-soft: #134e4a;
+    --band: #0b3532;
+    --band-text: #f0fdfa;
+    --band-dim: #5eead4;
+    --warn: #fbbf24;
+    --warn-soft: #451a03;
+    --good: #4ade80;
+    --good-soft: #052e16;
+    --bad: #f87171;
+    --bad-soft: #450a0a;
+    --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.45), 0 16px 36px -14px rgba(0, 0, 0, 0.7);
+  }
+}
+
+.card-shadow {
+  box-shadow: var(--shadow-card);
+}
+
+.font-ledger {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  input[type="checkbox"] {
+    min-height: 1.25rem;
+    min-width: 1.25rem;
+  }
+}
